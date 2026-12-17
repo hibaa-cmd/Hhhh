@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منارة العلم | رياض أطفال • ابتدائي • متوسط • ثانوي</title>
+<meta name="description" content="مدرسة منارة العلم بالخرطوم: نتعلّم بمحبة، ونرتقي بالأخلاق، ونبدع بالمعرفة، ونخدم مجتمعنا بمسؤولية.">
+<link rel="icon" href="logo.png">
+<meta name="theme-color" content="#15375b">
+<meta property="og:title" content="منارة العلم | نتعلّم بمحبة ونبدع بالمعرفة">
+<meta property="og:description" content="مدرسة منارة العلم بالخرطوم: تعليم من رياض الأطفال حتى المرحلة الثانوية.">
+<meta property="og:locale" content="ar_AR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  fontFamily: { sans: ['Cairo','sans-serif'] },
+  colors: { navy:'#15375b', navy2:'#1e4b73', gold:'#c9a35a', gold2:'#8a641f', teal:'#197c80', cream:'#f5f8fc', ink:'#46576a' }
+}}}
+</script>
+<style>
+  html{scroll-behavior:smooth;scroll-padding-top:120px}
+  body{font-family:'Cairo',sans-serif;color:#15375b;background:#fff}
+  .card{background:#fff;border:1px solid #dce5ed;border-radius:18px;box-shadow:0 8px 26px rgba(21,55,91,.08)}
+  .hero-bg{background:radial-gradient(circle at 15% 20%,#e5eef6 0,transparent 45%),linear-gradient(180deg,#f8fafc,#eff5fa)}
+  .stats-bg{background:#15375b;background-image:radial-gradient(circle at 90% 10%,rgba(25,124,128,.24),transparent 42%),radial-gradient(circle at 10% 100%,rgba(201,163,90,.12),transparent 36%)}
+  .nav-link{padding:.6rem .9rem;font-weight:600;font-size:.95rem;color:#15375b;border-bottom:3px solid transparent;white-space:nowrap}
+  .nav-link:hover,.nav-link.active{color:#8a641f;border-color:#c9a35a}
+  .btn-gold{background:#c9a35a;color:#15375b;font-weight:700;border-radius:12px;transition:.2s}
+  .btn-gold:hover{background:#8a641f;color:#fff}
+  .btn-outline{border:2px solid #15375b;color:#15375b;font-weight:700;border-radius:12px;transition:.2s}
+  .btn-outline:hover{background:#15375b;color:#fff}
+  .hero-in{animation:rise .8s ease both}
+  @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .skip-link{position:fixed;top:-5rem;left:1rem;z-index:100;background:#15375b;color:#fff;padding:.75rem 1rem;border-radius:.75rem}
+  .skip-link:focus{top:1rem}
+  @media (prefers-reduced-motion:reduce){.hero-in{animation:none}html{scroll-behavior:auto}}
+  :focus-visible{outline:3px solid #197c80;outline-offset:3px}
+  input,select,textarea{border:1px solid #cbd7e2;border-radius:12px;padding:.7rem .9rem;width:100%;background:#fff}
+  input:focus,select:focus,textarea:focus{border-color:#197c80;box-shadow:0 0 0 3px rgba(25,124,128,.15);outline:none}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">تجاوز إلى المحتوى</a>
+
+<!-- الشريط العلوي -->
+<div class="bg-navy text-white text-sm">
+  <div class="max-w-6xl mx-auto px-4 py-2 flex items-center justify-between gap-3">
+    <a href="#contact" class="btn-gold px-4 py-1.5 text-sm">سجّل الآن</a>
+    <div class="flex items-center gap-4">
+      <a href="tel:099999111" dir="ltr" class="hover:text-gold">📞 099999111</a>
+      <span class="hidden sm:inline text-white/70">الخرطوم</span>
+    </div>
+  </div>
+</div>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-[#dce5ed]">
+  <div class="max-w-6xl mx-auto px-4 flex items-center justify-between h-20">
+    <a href="#home" class="flex items-center"><img src="logo.png" alt="شعار منارة العلم" class="h-14 w-auto"></a>
+    <nav class="hidden lg:flex items-center" aria-label="القائمة الرئيسية">
+      <a class="nav-link active" href="#home">الرئيسية</a>
+      <a class="nav-link" href="#about">عن المدرسة</a>
+      <a class="nav-link" href="#stages">المراحل الدراسية</a>
+      <a class="nav-link" href="#why">لماذا منارة العلم؟</a>
+      <a class="nav-link" href="#news">الأنشطة والأخبار</a>
+      <a class="nav-link" href="#contact">القبول والتسجيل</a>
+      <a class="nav-link" href="#contact">اتصل بنا</a>
+    </nav>
+    <button id="menuBtn" class="lg:hidden p-2 rounded-lg border border-[#dce5ed]" aria-label="القائمة" aria-controls="mobileNav" aria-expanded="false">
+      <svg aria-hidden="true" width="26" height="26" fill="none" stroke="#15375b" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h18M4 13h18M4 19h18"/></svg>
+    </button>
+  </div>
+  <nav id="mobileNav" class="hidden lg:hidden border-t border-[#dce5ed] bg-white px-4 py-2 flex-col">
+    <a class="block py-3 font-semibold border-b border-[#e7edf3]" href="#home">الرئيسية</a>
+    <a class="block py-3 font-semibold border-b border-[#e7edf3]" href="#about">عن المدرسة</a>
+    <a class="block py-3 font-semibold border-b border-[#e7edf3]" href="#stages">المراحل الدراسية</a>
+    <a class="block py-3 font-semibold border-b border-[#e7edf3]" href="#why">لماذا منارة العلم؟</a>
+    <a class="block py-3 font-semibold border-b border-[#e7edf3]" href="#news">الأنشطة والأخبار</a>
+    <a class="block py-3 font-semibold border-b border-[#e7edf3]" href="#contact">القبول والتسجيل</a>
+    <a class="block py-3 font-semibold" href="#contact">اتصل بنا</a>
+  </nav>
+</header>
+
+<main id="main">
+<!-- البانر الرئيسي -->
+<section id="home" class="hero-bg">
+  <div class="max-w-6xl mx-auto px-4 py-14 lg:py-20 grid lg:grid-cols-2 gap-10 items-center">
+    <div class="hero-in">
+      <span class="inline-block bg-white border border-gold/60 text-gold2 font-semibold text-sm rounded-full px-4 py-1.5 mb-5">✓ القبول والتسجيل مفتوح للعام الدراسي الجديد</span>
+      <h1 class="text-4xl sm:text-5xl font-extrabold leading-[1.35] text-navy">نتعلّم بمحبة،<br>ونرتقي بالأخلاق،<br><span class="text-gold2">ونبدع بالمعرفة</span></h1>
+      <p class="mt-5 text-lg text-ink leading-8 max-w-lg">في منارة العلم نخدم مجتمعنا بمسؤولية، ونرافق أبناءنا من رياض الأطفال حتى الثانوية في بيئة تعليمية آمنة تضيء لهم طريق المعرفة.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#contact" class="btn-gold px-7 py-3">التسجيل والقبول</a>
+        <a href="#stages" class="btn-outline px-7 py-3">استكشف المراحل</a>
+      </div>
+      <div class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-ink border-t border-[#dce5ed] pt-5">
+        <span>📚 أربع مراحل دراسية</span><span>👩‍🏫 كادر تعليمي متميز</span><span>🤝 شراكة مع أولياء الأمور</span>
+      </div>
+    </div>
+    <div class="relative flex justify-center hero-in" style="animation-delay:.15s">
+      <div class="absolute inset-0 m-auto w-[78%] aspect-square rounded-full bg-gold/15"></div>
+      <div class="relative bg-white rounded-[28px] border border-[#dce5ed] shadow-xl p-8 max-w-sm w-full text-center">
+        <img src="logo.png" alt="شعار منارة العلم" class="w-full h-auto">
+        <p class="mt-3 text-teal font-bold">منارةٌ تهدي الأجيال إلى العلم</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- عن المدرسة -->
+<section id="about" class="bg-white py-14">
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <h2 class="text-3xl font-extrabold">رسالتنا</h2>
+    <div class="w-20 h-1 bg-gold mx-auto mt-3 rounded"></div>
+    <p class="mt-6 text-xl leading-9 text-ink">نتعلّم بمحبة، ونرتقي بالأخلاق، ونبدع بالمعرفة، ونخدم مجتمعنا بمسؤولية. هذه أربع قيم نبني عليها يوم أبنائنا الدراسي، من أول حرف في الروضة إلى باب الجامعة.</p>
+  </div>
+</section>
+
+<!-- المراحل الدراسية -->
+<section id="stages" class="bg-cream/60 py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-extrabold">المراحل الدراسية</h2>
+      <p class="mt-2 text-ink">رحلة تعليمية متميزة تبدأ من الطفولة المبكرة حتى التخرج</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <article class="card overflow-hidden"><div class="h-28 flex items-center justify-center text-5xl" style="background:#c9a35a">🧸</div><div class="p-5"><h3 class="font-bold text-lg">رياض الأطفال</h3><p class="mt-2 text-sm text-ink leading-7">تنمية مهارات الطفل والاستكشاف المبكر في بيئة مبهجة ومحفزة.</p></div></article>
+      <article class="card overflow-hidden"><div class="h-28 flex items-center justify-center text-5xl" style="background:#197c80">📖</div><div class="p-5"><h3 class="font-bold text-lg">المرحلة الابتدائية</h3><p class="mt-2 text-sm text-ink leading-7">تأسيس أكاديمي متين في القراءة والكتابة والعلوم والقيم الأساسية.</p></div></article>
+      <article class="card overflow-hidden"><div class="h-28 flex items-center justify-center text-5xl" style="background:#1e4b73">🔬</div><div class="p-5"><h3 class="font-bold text-lg">المرحلة المتوسطة</h3><p class="mt-2 text-sm text-ink leading-7">تطوير التفكير النقدي وبناء الشخصية والمهارات الحياتية.</p></div></article>
+      <article class="card overflow-hidden"><div class="h-28 flex items-center justify-center text-5xl" style="background:#15375b">🎓</div><div class="p-5"><h3 class="font-bold text-lg">المرحلة الثانوية</h3><p class="mt-2 text-sm text-ink leading-7">تأهيل أكاديمي متميز واكتساب قدرات المستقبل والاستعداد للجامعة.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- لماذا مدرستنا -->
+<section id="why" class="bg-white py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-extrabold">لماذا منارة العلم؟</h2>
+      <p class="mt-2 text-ink">مزايا تجعلنا الخيار الأول لأولياء الأمور والطلاب</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card p-6"><div class="w-12 h-12 rounded-xl bg-cream flex items-center justify-center text-2xl">🛡️</div><h3 class="mt-4 font-bold text-lg">بيئة آمنة ورعاية متكاملة</h3><p class="mt-2 text-sm text-ink leading-7">معايير عالية للسلامة والرعاية النفسية والجسدية لكل طالب.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 rounded-xl bg-cream flex items-center justify-center text-2xl">👨‍🏫</div><h3 class="mt-4 font-bold text-lg">كادر تعليمي متميز</h3><p class="mt-2 text-sm text-ink leading-7">معلمون ومربّون ذوو خبرة وكفاءة عالية.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 rounded-xl bg-cream flex items-center justify-center text-2xl">💻</div><h3 class="mt-4 font-bold text-lg">تعليم تقني متكامل</h3><p class="mt-2 text-sm text-ink leading-7">دمج التكنولوجيا الحديثة في التعليم لتعلّم تفاعلي.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 rounded-xl bg-cream flex items-center justify-center text-2xl">🌍</div><h3 class="mt-4 font-bold text-lg">برامج وقيم معتمدة</h3><p class="mt-2 text-sm text-ink leading-7">مناهج معتمدة تفتح آفاق المستقبل وتُرسّخ الأخلاق والهوية.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 rounded-xl bg-cream flex items-center justify-center text-2xl">🎨</div><h3 class="mt-4 font-bold text-lg">أنشطة إبداعية ورياضية</h3><p class="mt-2 text-sm text-ink leading-7">برامج رياضية وفنية ومسابقات تنمّي المواهب.</p></div>
+      <div class="card p-6"><div class="w-12 h-12 rounded-xl bg-cream flex items-center justify-center text-2xl">💬</div><h3 class="mt-4 font-bold text-lg">شراكة وتواصل مستمر</h3><p class="mt-2 text-sm text-ink leading-7">تواصل دائم مع أولياء الأمور لمتابعة تقدّم أبنائهم.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section class="stats-bg text-white py-14">
+  <div class="max-w-6xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+    <div><div class="text-4xl sm:text-5xl font-extrabold text-gold" data-count="4000" data-suffix="+">0</div><div class="mt-1 font-bold">طالب وطالبة</div><div class="text-sm text-white/70">بيئة تعليمية حيوية</div></div>
+    <div><div class="text-4xl sm:text-5xl font-extrabold text-gold" data-count="100" data-suffix="+">0</div><div class="mt-1 font-bold">معلم ومعلمة</div><div class="text-sm text-white/70">من ذوي الخبرة والكفاءة</div></div>
+    <div><div class="text-4xl sm:text-5xl font-extrabold text-gold" data-count="95" data-suffix="%">0</div><div class="mt-1 font-bold">نسبة النجاح</div><div class="text-sm text-white/70">تفوق أكاديمي وتميز مستمر</div></div>
+    <div><div class="text-4xl sm:text-5xl font-extrabold text-gold" data-count="4" data-suffix="">0</div><div class="mt-1 font-bold">مراحل دراسية</div><div class="text-sm text-white/70">من الروضة إلى الثانوية</div></div>
+  </div>
+</section>
+
+<!-- الأخبار والأنشطة -->
+<section id="news" class="bg-white py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-extrabold">أخبار وأنشطة المدرسة</h2>
+      <p class="mt-2 text-ink">تابعوا آخر فعاليات وإنجازات مجتمعنا المدرسي</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <article class="card overflow-hidden"><div class="h-36 flex items-center justify-center text-6xl bg-cream">🏆</div><div class="p-5"><span class="text-xs font-bold text-gold2 bg-gold/15 rounded-full px-3 py-1">إنجازات</span><h3 class="mt-3 font-bold leading-8">تكريم الطلاب المتفوقين في حفل نهاية الفصل الدراسي</h3><p class="mt-2 text-sm text-ink">١٥ ديسمبر ٢٠٢٦</p></div></article>
+      <article class="card overflow-hidden"><div class="h-36 flex items-center justify-center text-6xl bg-[#e5f2f2]">⚽</div><div class="p-5"><span class="text-xs font-bold text-teal bg-teal/15 rounded-full px-3 py-1">أنشطة رياضية</span><h3 class="mt-3 font-bold leading-8">انطلاق فعاليات اليوم الرياضي السنوي بمشاركة جميع المراحل</h3><p class="mt-2 text-sm text-ink">٨ ديسمبر ٢٠٢٦</p></div></article>
+      <article class="card overflow-hidden"><div class="h-36 flex items-center justify-center text-6xl bg-[#e8eef5]">🔭</div><div class="p-5"><span class="text-xs font-bold text-navy bg-navy/10 rounded-full px-3 py-1">فعاليات</span><h3 class="mt-3 font-bold leading-8">معرض العلوم السنوي واستعراض ابتكارات ومشاريع الطلاب</h3><p class="mt-2 text-sm text-ink">٢٨ نوفمبر ٢٠٢٦</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- التواصل والتسجيل -->
+<section id="contact" class="bg-cream/60 py-16">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-extrabold">القبول والتسجيل</h2>
+      <p class="mt-2 text-ink">املأ البيانات وسنفتح لك المحادثة عبر واتساب لإكمال التسجيل</p>
+    </div>
+    <div class="grid md:grid-cols-5 gap-6">
+      <form id="regForm" class="card p-6 md:col-span-3 space-y-4">
+        <div><label for="parent" class="block font-semibold mb-1">اسم ولي الأمر</label><input id="parent" name="parent" autocomplete="name" maxlength="80" required></div>
+        <div><label for="student" class="block font-semibold mb-1">اسم الطالب</label><input id="student" name="student" autocomplete="off" maxlength="80" required></div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div><label for="stage" class="block font-semibold mb-1">المرحلة</label>
+            <select id="stage" name="stage" required><option>رياض أطفال</option><option>ابتدائي</option><option>متوسط</option><option>ثانوي</option></select></div>
+          <div><label for="phone" class="block font-semibold mb-1">رقم الهاتف</label><input id="phone" name="phone" type="tel" dir="ltr" autocomplete="tel" inputmode="tel" required></div>
+        </div>
+        <button type="submit" class="btn-gold w-full py-3 text-lg">أرسل الطلب عبر واتساب</button>
+        <p class="text-sm text-ink leading-6">عند الإرسال ستُفتح محادثة واتساب وتتضمن البيانات التي أدخلتها. لا تُحفظ البيانات في هذا الموقع.</p>
+      </form>
+      <div class="md:col-span-2 space-y-4">
+        <div class="card p-6 space-y-3">
+          <h3 class="font-bold text-lg">بيانات التواصل</h3>
+          <p>📍 الخرطوم</p>
+          <p><a href="tel:099999111" dir="ltr" class="inline-block hover:text-gold2">📞 099999111</a></p>
+          <p><a href="mailto:info@manarat-alilm.com" dir="ltr" class="inline-block hover:text-gold2">✉️ info@manarat-alilm.com</a></p>
+          <a id="waDirect" target="_blank" rel="noopener noreferrer" class="btn-outline block text-center py-2.5">تواصل عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- الفوتر -->
+<footer class="bg-navy text-white">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+    <div>
+      <div class="bg-white rounded-2xl p-3 inline-block"><img src="logo.png" alt="شعار منارة العلم" class="h-14 w-auto"></div>
+      <p class="mt-4 text-sm text-white/75 leading-7">شريككم في بناء مستقبل أبنائكم نحو التميز والإبداع.</p>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3 text-gold">روابط سريعة</h4>
+      <ul class="space-y-2 text-sm text-white/80">
+        <li><a class="hover:text-gold" href="#about">عن المدرسة</a></li>
+        <li><a class="hover:text-gold" href="#stages">المراحل الدراسية</a></li>
+        <li><a class="hover:text-gold" href="#why">لماذا منارة العلم؟</a></li>
+        <li><a class="hover:text-gold" href="#news">الأخبار والأنشطة</a></li>
+        <li><a class="hover:text-gold" href="#contact">القبول والتسجيل</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3 text-gold">اتصل بنا</h4>
+      <ul class="space-y-2 text-sm text-white/80">
+        <li dir="ltr" class="text-right"><a href="tel:099999111" class="hover:text-gold">099999111</a></li>
+        <li dir="ltr" class="text-right"><a href="mailto:info@manarat-alilm.com" class="hover:text-gold">info@manarat-alilm.com</a></li>
+        <li>الخرطوم</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="font-bold mb-3 text-gold">موقعنا على الخريطة</h4>
+      <iframe title="موقع المدرسة" class="w-full h-36 rounded-xl border-0" loading="lazy"
+        src="https://maps.google.com/maps?q=%D8%A7%D9%84%D8%AE%D8%B1%D8%B7%D9%88%D9%85&output=embed"></iframe>
+    </div>
+  </div>
+  <div class="border-t border-white/10 py-4 text-center text-sm text-white/60">جميع الحقوق محفوظة © 2026 منارة العلم</div>
+</footer>
+
+<script>
+  // رقم واتساب: غيّره عند الحاجة (بصيغة دولية بدون + أو أصفار). السودان = 249
+  const WA = "24999999111";
+
+  document.getElementById('waDirect').href = `https://wa.me/${WA}?text=${encodeURIComponent('السلام عليكم، أرغب في الاستفسار عن التسجيل في مدرسة منارة العلم')}`;
+
+  document.getElementById('regForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const msg = `السلام عليكم، أرغب في التسجيل بمدرسة منارة العلم.\nولي الأمر: ${v('parent')}\nالطالب: ${v('student')}\nالمرحلة: ${v('stage')}\nالهاتف: ${v('phone')}`;
+    window.open(`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+  });
+
+  // قائمة الجوال
+  const btn = document.getElementById('menuBtn'), mnav = document.getElementById('mobileNav');
+  btn.addEventListener('click', () => {
+    const open = mnav.classList.toggle('hidden') === false;
+    mnav.classList.toggle('flex', open);
+    btn.setAttribute('aria-expanded', open);
+  });
+  mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mnav.classList.add('hidden'); mnav.classList.remove('flex'); btn.setAttribute('aria-expanded', false); }));
+
+  // تمييز الرابط النشط
+  const links = document.querySelectorAll('header .nav-link');
+  const secs = ['home','about','stages','why','news','contact'].map(id => document.getElementById(id));
+  addEventListener('scroll', () => {
+    let cur = 'home';
+    secs.forEach(s => { if (s.getBoundingClientRect().top < 160) cur = s.id; });
+    links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + cur));
+  }, { passive: true });
+
+  // عدّاد الأرقام
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    if (!en.isIntersecting) return;
+    const el = en.target, end = +el.dataset.count, suf = el.dataset.suffix;
+    io.unobserve(el);
+    if (reduce) { el.textContent = end.toLocaleString('ar') + suf; return; }
+    const t0 = performance.now();
+    (function tick(t) {
+      const p = Math.min((t - t0) / 1200, 1);
+      el.textContent = Math.round(end * p).toLocaleString('ar') + suf;
+      if (p < 1) requestAnimationFrame(tick);
+    })(t0);
+  }), { threshold: .5 });
+  document.querySelectorAll('[data-count]').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
